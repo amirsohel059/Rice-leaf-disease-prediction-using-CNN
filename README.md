@@ -47,8 +47,11 @@ This project demonstrates the process of developing an image classification mode
 
 ## How to Use
 
-Provide instructions on how to use your project. For example:
 - Clone this repository to your local machine.
-- Install the required dependencies (mention them).
-- Run `model_training.py` to train the model.
-- Use `model_evaluation.py` to evaluate the model's performance.
+- Install the required dependencies:
+  - `pip install -r requirements.txt`
+- Load your dataset into a `Data/` directory with one folder per class.
+- Train the model with `python model_training.py` or import `build_model`/`train_model` from `model_training.py`.
+- Evaluate predictions with `python model_evaluation.py` or call `predict`/`evaluate_model` from `model_evaluation.py`.
+
+The project now includes reusable Python modules that match the notebook logic but fix the invalid input shape and prediction code that caused runtime errors.
